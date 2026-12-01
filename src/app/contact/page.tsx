@@ -27,7 +27,7 @@ export default function Contact() {
 
       <p>I&apos;d also love to connect through social media. Feel free to reach out on any of my profiles below:</p>
       
-      <ul className="list">
+      <ul>
         <li><b>Discord</b>: My Discord username is <code><a href="https://discord.com/users/819907792935976992" target="_blank" rel="noopener noreferrer">tafi_ak</a></code>, best for quick chats.</li>
 
         <li><b>AoPS</b>: at <a href="https://artofproblemsolving.com/community/user/549337" target="_blank" rel="noopener noreferrer">Tafi_ak</a>. Don&apos;t hesitate to shoot me a PM.</li>
@@ -41,17 +41,8 @@ export default function Contact() {
 
 
       <style>{/* css */`
-        .list{
-          list-style-position: outside;
-          padding-left: 1.1em;
-          margin: 0;
-          display: flex;
-          flex-direction: column;
-          gap: 10px;
-        }
         b{
-          font-family: tahoma;
-          font-size: .95rem;
+          font-size: 1rem;
         }
       `}
       

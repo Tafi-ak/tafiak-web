@@ -27,7 +27,9 @@ export default function Header() {
     <header className="header-main">
       <div className="header-inner">
         <Link href="/" className="logo" onClick={closeMenu}>
-          Abdullahil Kafi <span className="logo-handle">(tafiak)</span>
+          <h1 className="myname-h1">
+            Abdullahil Kafi <span className="logo-handle">(tafiak)</span>
+          </h1>
         </Link>
 
         <nav className="nav-bar" aria-label="Main navigation">
@@ -113,6 +115,9 @@ export default function Header() {
       .in-building a{
         text-decoration: none;
         color: blue;
+      }
+      .myname-h1{
+        font-size: 1.6rem;
       }
     `}
 

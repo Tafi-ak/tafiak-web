@@ -23,21 +23,35 @@ export default function About() {
 
 
       <p className="about-text">
-        Hi, I&apos;m Abdullahil Kafi, known online as <Link href="/tafiak"><code>tafiak</code></Link>. I have a deep interest in mathematics, particularly Olympiad math and I&apos;m a retired contestant. Over the past five years, I have actively explored various areas of mathematics, sharpening my analytical thinking and problem-solving skills. You can view my full background on my <a href="/pdf/cv.pdf">CV</a>.
+        Hi, I&apos;m Abdullahil Kafi, known online as <Link href="/tafiak"><code>tafiak</code></Link>. I have a deep interest in mathematics, particularly Olympiad math and I&apos;m a retired contestant. Over the past five years, I have actively explored various areas of mathematics, sharpening my analytical thinking and problem-solving skills.
       </p>
 
       
 
       <h2>Activities</h2>
       <p>
-        I currently teach Olympiad math to students worldwide &mdash; see more on my <Link href="/program">program</Link> page.
+        I currently teach Olympiad math to students worldwide &mdash; see more on my <Link href="/program">program</Link> page. Alongside this, here is a quick look at my work experience and a few side projects:
       </p>
+      <ul className="activities-ul">
+        <li>
+          <strong>Work:</strong> Instructor at <a href="https://web.evanchen.cc/otis.html" target="_blank" rel="noopener noreferrer">OTIS</a>.
+        </li>
+        <li>
+          <strong>Past Experience:</strong> Independent contractor at <a href="https://www.shefscholars.com/" target="_blank" rel="noopener noreferrer">SCMA</a>.
+        </li>
+        <li>
+          <strong>Fun Projects:</strong> Voluntary contributor for <a href="https://guessr.evanchen.cc/" target="_blank" rel="noopener noreferrer">GeoGuessr</a>, and part of a team translating a geometry book into English {" "}
+          <span className="translated-original">[<a href="https://www.scribd.com/document/793598916/Plane-Geometry-Translation-1" target="_blank" rel="noopener noreferrer">translated</a>]</span>{""}
+          <span className="translated-original">[<a href="https://lii4.github.io/Plane_Geometry.pdf" target="_blank" rel="noopener noreferrer">original</a>]</span>.
+        </li>
+      </ul>
       <p>
         While mathematics is my primary passion, I am equally enthusiastic about entrepreneurship and applying analytical thinking to real-world problems. Outside of my core studies and projects, I enjoy reading novels and books on entrepreneurship, as well as listening to music to relax and stay inspired.
       </p>
       <p>
         For updates on my current work, priorities, and focus areas, visit my <Link href="/now">now</Link> page.
       </p>
+
 
 
 
@@ -68,6 +82,12 @@ export default function About() {
           margin-left: 10px;
           margin-top: 15px;
           margin-bottom: 10px;
+        }
+        .activities-ul li strong{
+          font-size: 1rem;
+        }
+        .translated-original{
+          font-size: .9rem;
         }
         @media (max-width: 48rem) {
           .about-photo{
