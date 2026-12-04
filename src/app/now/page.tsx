@@ -40,7 +40,7 @@ export default function Now() {
 
 
       <h2>
-        Hobbies
+        Reading and Hobbies
       </h2>
 
       <p>
