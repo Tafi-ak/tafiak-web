@@ -30,7 +30,7 @@ export default function About() {
 
       <h2>Activities</h2>
       <p>
-        I currently teach Olympiad math to students worldwide &mdash; see more on my <Link href="/program">program</Link> page. Alongside this, here is a quick look at my work experience and a few side projects:
+        I currently teach Olympiad math to students worldwide &mdash; see more on my <Link href="/training">training</Link> page. Alongside this, here is a quick look at my work experience and a few side projects:
       </p>
       <ul className="activities-ul">
         <li>
@@ -82,9 +82,6 @@ export default function About() {
           margin-left: 10px;
           margin-top: 15px;
           margin-bottom: 10px;
-        }
-        .activities-ul li strong{
-          font-size: 1rem;
         }
         .translated-original{
           font-size: .9rem;

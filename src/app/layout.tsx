@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://tafiak.com"),
   title: {
-    default: "Abdullahil Kafi (tafiak) \u2022 Math Olympiad Instructor & Problem Solver",
+    default: "Abdullahil Kafi (tafiak) \u2022 Math Olympiad Instructor",
     template: "%s \u2022 Abdullahil Kafi (tafiak)",
   },
   description:
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Abdullahil Kafi (tafiak)",
     description:
-      "Official website of Abdullahil Kafi (tafiak). International Olympiad math instructor and analytical problem solver.",
+      "Official website of Abdullahil Kafi (tafiak). International Olympiad math instructor and problem solver.",
     url: "https://tafiak.com",
     siteName: "Abdullahil Kafi (tafiak)",
     locale: "en_US",
@@ -67,7 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         url: "https://tafiak.com",
         jobTitle: "Olympiad Math Instructor",
         description:
-          "Abdullahil Kafi (Tafiak) is an Olympiad mathematics instructor, USEMO grader, and analytical problem solver.",
+          "Abdullahil Kafi (Tafiak) is an Olympiad mathematics instructor, USEMO grader, and problem solver.",
         knowsAbout: [
           "Olympiad Mathematics",
           "Euclidean Geometry",

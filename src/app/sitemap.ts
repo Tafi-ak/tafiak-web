@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/now",
     "/tafiak",
     "/blog",
-    "/program",
+    "/training",
     "/contact",
   ];
 

@@ -41,7 +41,7 @@ export default function Footer() {
               <nav>
                 <ul>
                   <li><Link href="/blog">Blog</Link></li>
-                  <li><Link href="/program">Program</Link></li>
+                  <li><Link href="/training">Training</Link></li>
                 </ul>
               </nav>
             </div>

@@ -9,7 +9,7 @@ const navLinks = [
   { href: "/now", label: "Now" },
   { href: "/tafiak", label: "Tafiak" },
   { href: "/blog", label: "Blog" },
-  { href: "/program", label: "Program" },
+  { href: "/training", label: "Training" },
   { href: "/contact", label: "Contact" },
 ];
 
