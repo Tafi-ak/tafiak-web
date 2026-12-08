@@ -61,8 +61,8 @@ export default function Training() {
         </li>
         <li>
           <strong>Availability:</strong> Provide your weekly available time
-          windows and time zone (e.g., Friday 10:00 AM-1:00 PM, Sunday 7:00 PM-10:30
-          PM, so on ... EST).
+          windows and your time zone (e.g., Friday 10:00 AM-1:00 PM, Sunday 7:00 PM-10:30
+          PM, so on ...).
         </li>
       </ul>
 

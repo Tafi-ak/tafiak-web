@@ -57,7 +57,7 @@ export default function About() {
 
       <h2>Education</h2>
       <p>
-        I am currently completing my 12th grade at Shahid Mamun Mahmud Police Lines School and College in Rajshahi, Bangladesh. Earlier in my academic journey, I briefly attended Rajshahi Govt. City College before taking an unfortunate four-year hiatus, later resuming my studies to complete my higher secondary education.
+        I am currently completing my 12th grade at Shahid Mamun Mahmud Police Lines School and College in Rajshahi, Bangladesh. Earlier in my academic journey, I briefly attended Rajshahi Govt. City College before taking an unfortunate four-year hiatus, later resuming my studies to complete my 12th grade.
       </p>
 
 

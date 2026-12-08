@@ -40,13 +40,6 @@ export default function Contact() {
 
 
 
-      <style>{/* css */`
-        b{
-          font-size: 1rem;
-        }
-      `}
-      
-    </style>
 
     </div>
   );
