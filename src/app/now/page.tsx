@@ -44,7 +44,7 @@ export default function Now() {
           I am more of a casual reader. Currently reading <a href="https://www.rokomari.com/book/194425/agatha-christie-somogro-1" target="_blank" rel="noopener noreferrer">Agatha Christie Somogro-1</a>, and the Bangla translation of <a href="https://www.rokomari.com/book/207896/give-and-take" target="_blank" rel="noopener noreferrer">Give and Take</a> by Adam Grant.
         </li>
         <li>
-          Building a database for this website.
+          Setting up the database for this site with <a href="https://turso.tech" target="_blank" rel="noopener noreferrer">Turso</a>.
         </li>
       </ul>
 
