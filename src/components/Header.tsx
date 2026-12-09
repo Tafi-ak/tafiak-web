@@ -98,24 +98,17 @@ export default function Header() {
     </header>
 
 
-    <section className="in-building">
-            Site under construction! Inquiries: <Link href="/contact"><strong>contact</strong></Link>
-    </section>
+
+
+    {/* PLACE FOR NOTICE */}
+
+
+    
 
 
 
 
     <style>{/* css */`
-      .in-building{
-        color: #ffffff;
-        background-color: #4299d7;
-        text-align: center;
-        font-size: 1rem;
-      }
-      .in-building a{
-        text-decoration: none;
-        color: blue;
-      }
       .myname-h1{
         font-size: 1.6rem;
       }

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import "katex/dist/katex.min.css";
+import { Math } from "@/components/Math";
+
 
 export const metadata: Metadata = {
   title: "Tafiak",
@@ -28,7 +30,7 @@ export default function Tafiak() {
       </p>
 
       <p>
-        To be honest, I had no idea what I was doing at first. I watched a ton of YouTube videos and had to learn a lot of new things from scratch&mdash;including Git, VS Code, and the Next.js framework. At first, I was thinking of using Astro, but for some reason, I ended up switching to Next.js. I also had to figure out how to deploy a website on Hostinger, which was a bit tricky in the beginning, but after plenty of trial and error, I finally got everything working.
+        To be honest, I had no idea what I was doing at first. I watched a ton of YouTube videos and had to learn a lot of new things from scratch&mdash;including Git, VS Code, and the Next.js framework. At first, I was thinking of using <a href="https://astro.build/" target="_blank" rel="noopener noreferrer">Astro</a>, but for some reason, I ended up switching to Next.js. I also had to figure out how to deploy a website on Hostinger, which was a bit tricky in the beginning, but after plenty of trial and error, I finally got everything working.
       </p>
 
 
@@ -58,7 +60,7 @@ export default function Tafiak() {
         </li>
 
         <li>
-          This site borrows a bit of the flavor of <a href="https://web.evanchen.cc/" target="_blank" rel="noopener noreferrer">Evan Chen</a>&apos;s personal website, especially on the <code>about</code> page including styling the links in classic LaTeX blue.
+          This site borrows a bit of the flavor of <a href="https://web.evanchen.cc/" target="_blank" rel="noopener noreferrer">Evan Chen</a>&apos;s personal website, especially on the <code>about</code> page including styling the links in classic <Math>{String.raw`\LaTeX{}`}</Math> blue.
         </li>
 
         <li>
