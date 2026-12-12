@@ -68,10 +68,10 @@ export default function Training() {
 
       <div className="apply-action">
         <a
-          href="mailto:kafi@tafiak.com"
+          href="training/apply"
           className="apply-btn"
         >
-          Apply via email
+          Apply here
         </a>
       </div>
 
