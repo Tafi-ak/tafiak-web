@@ -4,6 +4,11 @@ import { useActionState } from "react";
 import { useState } from "react";
 import { submitForm } from "./actions";
 import Link from "next/link";
+import { Metadata } from "next";
+
+
+
+
 
 
 
@@ -71,6 +76,9 @@ function formatTo12Hour(time24: string): string {
 
 
 
+
+
+
 export default function ApplyPage() {
   const [state, formAction, isPending] = useActionState(submitForm, null);
 
@@ -105,7 +113,7 @@ export default function ApplyPage() {
 
       <form action={formAction} className="application-form">
 
-        <label className="form-headings">Personal Information</label>
+        <label className="form-headings">Student's Information</label>
 
         <input
           type="text"
