@@ -339,148 +339,146 @@ export default function ApplyPage() {
 
       <style>{/* css */`
         .application-form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  max-width: 450px;
-  margin: 0px auto;
-}
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+          max-width: 450px;
+          margin: 0px auto;
+        }
 
-.form-input {
-  box-sizing: border-box;
-  width: 100%;
-  padding: 8px 8px;
-  border: 1px solid #949aa2;
-  border-radius: 5px;
-  font-size: 15px;
-  background-color: #ffffff;
-  color: #000000;
-  color-scheme: light;
-}
+        .form-input {
+          box-sizing: border-box;
+          width: 100%;
+          padding: 8px 8px;
+          border: 1px solid #949aa2;
+          border-radius: 5px;
+          font-size: 15px;
+          background-color: #ffffff;
+          color: #000000;
+          color-scheme: light;
+        }
 
-.form-input:focus {
-  border-color: #2563eb;
-  outline: none;
-}
+        .form-input:focus {
+          border-color: #2563eb;
+          outline: none;
+        }
 
-.form-input::placeholder {
-  color: #949aa2;
-  font-size: 14px;
-}
+        .form-input::placeholder {
+          color: #949aa2;
+          font-size: 14px;
+        }
 
-.form-headings {
-  font-family: tahoma;
-  font-size: 17px;
-}
+        .form-headings {
+          font-family: tahoma;
+          font-size: 17px;
+        }
 
-.submit-btn {
-  width: 100%;
-  padding: 10px 0px;
-  border: none;
-  border-radius: 5px;
-  background-color: #1e3a8a;
-  color: #ffffff;
-  font-size: 15px;
-  cursor: pointer;
-}
+        .submit-btn {
+          width: 100%;
+          padding: 10px 0px;
+          border: none;
+          border-radius: 5px;
+          background-color: #1e3a8a;
+          color: #ffffff;
+          font-size: 15px;
+          cursor: pointer;
+        }
 
-.submit-btn:hover {
-  background-color: #2e4c9f;
-}
+        .submit-btn:hover {
+          background-color: #2e4c9f;
+        }
 
-.submit-btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
+        .submit-btn:disabled {
+          opacity: 0.6;
+          cursor: not-allowed;
+        }
 
-.syllabus-check {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 14px;
-  color: #1e293b;
-  cursor: pointer;
-  user-select: none;
-}
+        .syllabus-check {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 14px;
+          color: #1e293b;
+          cursor: pointer;
+          user-select: none;
+        }
 
-.syllabus-check input {
-  width: 14px;
-  height: 14px;
-  accent-color: #2563eb;
-  cursor: pointer;
-}
+        .syllabus-check input {
+          width: 14px;
+          height: 14px;
+          accent-color: #2563eb;
+          cursor: pointer;
+        }
 
-.submit-msg {
-  margin: 0;
-  color: #22d162;
-  font-size: 16px;
-  font-weight: 500;
-  text-align: center;
-}
+        .submit-msg {
+          margin: 0;
+          color: #22d162;
+          font-size: 16px;
+          font-weight: 500;
+          text-align: center;
+        }
 
-select.form-input {
-  font-size: 14px;
-  background-color: #ffffff;
-  color: #000000;
-  -webkit-appearance: none;
-  appearance: none;
-  padding-right: 28px;
-  background-image:
-    linear-gradient(45deg, transparent 50%, #6b7280 50%),
-    linear-gradient(135deg, #6b7280 50%, transparent 50%);
-  background-position:
-    calc(100% - 15px) center,
-    calc(100% - 10px) center;
-  background-size:
-    5px 5px,
-    5px 5px;
-  background-repeat: no-repeat;
-}
-
-
-
-select.form-input:invalid {
-  color: #949aa2;
-}
-
-select.form-input option {
-  font-size: 14px;
-  background-color: #ffffff;
-  color: #000000;
-}
-
-input[type="time"].form-input {
-  background-color: #ffffff;
-  color: #000000;
-}
+        select.form-input {
+          font-size: 14px;
+          background-color: #ffffff;
+          color: #000000;
+          -webkit-appearance: none;
+          appearance: none;
+          padding-right: 28px;
+          background-image:
+            linear-gradient(45deg, transparent 50%, #6b7280 50%),
+            linear-gradient(135deg, #6b7280 50%, transparent 50%);
+          background-position:
+            calc(100% - 15px) center,
+            calc(100% - 10px) center;
+          background-size:
+            5px 5px,
+            5px 5px;
+          background-repeat: no-repeat;
+        }
 
 
+
+        select.form-input:invalid {
+          color: #949aa2;
+        }
+
+        select.form-input option {
+          font-size: 14px;
+          background-color: #ffffff;
+          color: #000000;
+        }
+
+        input[type="time"].form-input {
+          background-color: #ffffff;
+          color: #000000;
+        }
 
 
 
 
 
-#start-time {
-  position: relative;
-  -webkit-appearance: none;
-  appearance: none;
-  padding-right: 28px;
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YjcyODAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwb2x5bGluZSBwb2ludHM9IjEyIDYgMTIgMTIgMTYgMTQiLz48L3N2Zz4=");
-  background-repeat: no-repeat;
-  background-position: right 8px center;
-  background-size: 15px 15px;
-}
-
-#start-time::-webkit-calendar-picker-indicator {
-  opacity: 0;
-  position: absolute;
-  right: 0;
-  width: 28px;
-  height: 100%;
-  cursor: pointer;
-}
 
 
+        #start-time {
+          position: relative;
+          -webkit-appearance: none;
+          appearance: none;
+          padding-right: 28px;
+          background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YjcyODAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwb2x5bGluZSBwb2ludHM9IjEyIDYgMTIgMTIgMTYgMTQiLz48L3N2Zz4=");
+          background-repeat: no-repeat;
+          background-position: right 8px center;
+          background-size: 15px 15px;
+        }
+
+        #start-time::-webkit-calendar-picker-indicator {
+          opacity: 0;
+          position: absolute;
+          right: 0;
+          width: 28px;
+          height: 100%;
+          cursor: pointer;
+        }
 
 
 
@@ -489,114 +487,128 @@ input[type="time"].form-input {
 
 
 
-.form-hint {
-  display: block;
-  margin: 0;
-  font-size: 13px;
-  color: #64748b;
-  line-height: 1.4;
-}
 
-.hint-icon {
-  color: #cf9f11;
-  font-size: 13px;
-  line-height: 1.3;
-  flex-shrink: 0;
-}
 
-.schedule-section {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
+        .form-hint {
+          display: block;
+          margin: 0;
+          font-size: 13px;
+          color: #64748b;
+          line-height: 1.4;
+        }
 
-.slot-input {
-  padding: 6px 8px;
-  font-size: 13px;
-}
+        .hint-icon {
+          color: #cf9f11;
+          font-size: 13px;
+          line-height: 1.3;
+          flex-shrink: 0;
+        }
 
-.slot-row {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  align-items: center;
-  gap: 8px;
-  width: 100%;
-}
+        .schedule-section {
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+        }
 
-.slot-row .form-input {
-  width: auto;
-  min-width: 0;
-  margin: 0;
-  height: 36px;
-}
+        .slot-input {
+          padding: 6px 8px;
+          font-size: 13px;
+        }
 
-.slot-day {
-  flex: 0.9;
-}
+        .slot-row {
+          display: flex;
+          flex-direction: row;
+          flex-wrap: nowrap;
+          align-items: center;
+          gap: 8px;
+          width: 100%;
+        }
 
-.slot-time {
-  flex: 1;
-}
+        .slot-row .form-input {
+          width: auto;
+          min-width: 0;
+          margin: 0;
+          height: 36px;
+        }
 
-.form-input:disabled,
-.slot-disabled {
-  background-color: #f3f4f6 !important;
-  color: #6b7280 !important;
-  -webkit-text-fill-color: #6b7280;
-  opacity: 1;
-  cursor: not-allowed;
-}
+        .slot-day {
+          flex: 0.9;
+        }
 
-.slot-separator,
-.slot-tz {
-  flex-shrink: 0;
-  white-space: nowrap;
-  font-size: 0.9rem;
-}
+        .slot-time {
+          flex: 1;
+        }
 
-.slot-summary {
-  margin-bottom: 0px;
-  margin-top: 15px;
-  font-size: 0.875rem;
-  color: #4b5563;
-}
+        .form-input:disabled,
+        .slot-disabled {
+          background-color: #e8eaec !important;
+          color: #6b7280 !important;
+          -webkit-text-fill-color: #6b7280;
+          background-image: none !important;
+          -webkit-appearance: none;
+          appearance: none;
+          opacity: 1;
+          cursor: not-allowed;
+        }
 
-.slot-summary strong {
-  font-family: "Manrope", "Inter", sans-serif;
-  font-weight: 600;
-  color: #1e3a8a;
-  font-variant-numeric: tabular-nums;
-}
+        .form-input:disabled::-webkit-calendar-picker-indicator,
+        .slot-disabled::-webkit-calendar-picker-indicator {
+          display: none !important;
+          -webkit-appearance: none;
+        }
 
-.display-time-zone-heading {
-  display: block;
-  font-size: 15px;
-  margin-bottom: 3px;
-}
 
-.enter-your-time-zone {
-  display: block;
-  font-size: 15px;
-  margin-top: 10px;
-  margin-bottom: 3px;
-}
 
-.preferred-2-hour-time-slot {
-  display: block;
-  font-size: 15px;
-  margin-top: 10px;
-  margin-bottom: 3px;
-}
 
-@media (max-width: 480px) {
-  .slot-row {
-    flex-wrap: wrap;
-  }
-  .slot-day {
-    flex-basis: 100%;
-  }
-}
+        .slot-separator,
+        .slot-tz {
+          flex-shrink: 0;
+          white-space: nowrap;
+          font-size: 0.9rem;
+        }
+
+        .slot-summary {
+          margin-bottom: 0px;
+          margin-top: 15px;
+          font-size: 0.875rem;
+          color: #4b5563;
+        }
+
+        .slot-summary strong {
+          font-family: "Manrope", "Inter", sans-serif;
+          font-weight: 600;
+          color: #1e3a8a;
+          font-variant-numeric: tabular-nums;
+        }
+
+        .display-time-zone-heading {
+          display: block;
+          font-size: 15px;
+          margin-bottom: 3px;
+        }
+
+        .enter-your-time-zone {
+          display: block;
+          font-size: 15px;
+          margin-top: 10px;
+          margin-bottom: 3px;
+        }
+
+        .preferred-2-hour-time-slot {
+          display: block;
+          font-size: 15px;
+          margin-top: 10px;
+          margin-bottom: 3px;
+        }
+
+        @media (max-width: 480px) {
+          .slot-row {
+            flex-wrap: wrap;
+          }
+          .slot-day {
+            flex-basis: 100%;
+          }
+        }
 
 
 
