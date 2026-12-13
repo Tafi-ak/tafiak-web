@@ -452,7 +452,20 @@ select.form-input option {
 input[type="time"].form-input {
   background-color: #ffffff;
   color: #000000;
+  color-scheme: light;
 }
+
+input[type="time"].form-input::-webkit-calendar-picker-indicator {
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+input[type="time"].slot-disabled::-webkit-calendar-picker-indicator,
+input[type="time"]:disabled::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+}
+
 
 .form-hint {
   display: block;
