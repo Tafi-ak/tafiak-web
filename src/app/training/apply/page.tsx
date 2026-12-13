@@ -452,19 +452,41 @@ select.form-input option {
 input[type="time"].form-input {
   background-color: #ffffff;
   color: #000000;
-  color-scheme: light;
 }
 
-input[type="time"].form-input::-webkit-calendar-picker-indicator {
-  opacity: 0.55;
+
+
+
+
+
+
+#start-time {
+  position: relative;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YjcyODAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwb2x5bGluZSBwb2ludHM9IjEyIDYgMTIgMTIgMTYgMTQiLz48L3N2Zz4=");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 15px 15px;
+}
+
+#start-time::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  width: 28px;
+  height: 100%;
   cursor: pointer;
 }
 
-input[type="time"].slot-disabled::-webkit-calendar-picker-indicator,
-input[type="time"]:disabled::-webkit-calendar-picker-indicator {
-  display: none;
-  -webkit-appearance: none;
-}
+
+
+
+
+
+
+
 
 
 .form-hint {
