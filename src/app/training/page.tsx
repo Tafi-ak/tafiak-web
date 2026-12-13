@@ -71,7 +71,7 @@ export default function Training() {
           href="training/apply"
           className="apply-btn"
         >
-          Apply here
+          Apply Here
         </a>
       </div>
 
@@ -85,21 +85,29 @@ export default function Training() {
         }
 
         .apply-btn {
-          display: inline-block;
-          padding: 0.7rem 1.4rem;
-          background-color: #1e3a8a;
-          color: #ffffff;
-          font-weight: 600;
-          font-size: 0.95rem;
-          text-decoration: none;
-          border-radius: 6px;
+          display: block;
+          width: 200px;
+          padding: 10px 0px;
+          border: none;
+          border-radius: 5px;
+          background-color: #1e3a8a !important;
+          font-family: "Inter", "Manrope", Arial, sans-serif;
+          color: #ffffff !important;
+          font-size: 15px;
+          font-weight: 500;
+          text-align: center;
+          -webkit-appearance: none;
+          appearance: none;
+          cursor: pointer;
           transition: background-color 0.15s ease;
         }
 
         .apply-btn:hover {
-          background-color: #172554;
-          color: #e6ecff;
+          background-color: #2e4c9f !important;
+          text-decoration: none;
         }
+
+
 
       `}</style>
     </div>
