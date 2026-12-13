@@ -86,7 +86,8 @@ export default function ApplyPage() {
   const [timeZone, setTimeZone] = useState("");
   const [customTz, setCustomTz] = useState("");
   const [day, setDay] = useState("");
-  const [startTime, setStartTime] = useState("10:00");
+  const [startTime, setStartTime] = useState("");
+  
 
   // 2. Derived variables right below the hooks
   const isOther = timeZone === "OTHER";
@@ -261,12 +262,21 @@ export default function ApplyPage() {
                 id="start-time"
                 name="startTime"
                 aria-label="Start time"
-                type="time"
+                type={startTime ? "time" : "text"}
+                onFocus={(e) => {
+                  e.target.type = "time";
+                  e.target.showPicker?.();
+                }}
+                onBlur={(e) => {
+                  if (!e.target.value) e.target.type = "text";
+                }}
+                placeholder="Select a time"
                 required
                 value={startTime}
                 onChange={(e) => setStartTime(e.target.value)}
                 className="form-input slot-time"
               />
+
 
               <span className="slot-separator">to</span>
 
@@ -479,6 +489,18 @@ export default function ApplyPage() {
           height: 100%;
           cursor: pointer;
         }
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
