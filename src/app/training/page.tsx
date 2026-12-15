@@ -48,7 +48,7 @@ export default function Training() {
       <h2>Application</h2>
 
       <p>
-        Ready to start? Send in your application through the button below, and we can set up everything from there. If you have any questions first, feel free to email me.
+        Send in your application through the button below, and we can set up everything from there. If you have any questions first, feel free to email me at <a href="mailto:kafi@tafiak.com">kafi@tafiak.com</a>.
       </p>
 
       <div className="apply-action">
