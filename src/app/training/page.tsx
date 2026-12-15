@@ -12,7 +12,9 @@ export default function Training() {
       <h1>The Program</h1>
 
       <p>
-        I run a 1-on-1 math Olympiad proof-based training program for students worldwide preparing for national-level competitions and beyond (such as USAJMO/USAMO, BMO, CMO, TSTs, etc.).
+        I run a 1-on-1 proof-based math Olympiad training program for students
+        worldwide preparing for national-level competitions and beyond (such as
+        USAJMO/USAMO, BMO, CMO, and TSTs, etc.).
       </p>
 
       <h2>Format and Structure</h2>
@@ -28,7 +30,7 @@ export default function Training() {
       <ul className="program-structure-ul">
         <li>Weekly 2-hour 1-on-1 sessions.</li>
         <li>
-          Weekly problem sets (psets) and handouts—see a sample handout on{" "}
+          Weekly problem sets (psets) and handouts&mdash;see a sample handout on{" "}
           <a href="/pdf/pop.pdf" rel="noopener noreferrer">
             Power of a Point and its Linearity
           </a>
@@ -46,31 +48,11 @@ export default function Training() {
       <h2>Application</h2>
 
       <p>
-        I accept a limited number of 1-on-1 students at a time to ensure thorough
-        feedback on every proof. To apply or inquire about availability, please
-        send an email with the following details:
+        Ready to start? Send in your application through the button below, and we can set up everything from there. If you have any questions first, feel free to email me.
       </p>
-      <ul>
-        <li>
-          <strong>Introduction:</strong> Briefly introduce yourself, including your
-          current grade and math background.
-        </li>
-        <li>
-          <strong>Goals:</strong> Outline your goals for this academic year and
-          the upcoming contests you are aiming for.
-        </li>
-        <li>
-          <strong>Availability:</strong> Provide your weekly available time
-          windows and your time zone (e.g., Friday 10:00 AM-1:00 PM, Sunday 7:00 PM-10:30
-          PM, so on ...).
-        </li>
-      </ul>
 
       <div className="apply-action">
-        <a
-          href="training/apply"
-          className="apply-btn"
-        >
+        <a href="/training/apply" className="apply-btn">
           Apply Here
         </a>
       </div>
@@ -86,7 +68,7 @@ export default function Training() {
 
         .apply-btn {
           display: block;
-          width: 200px;
+          width: 180px;
           padding: 10px 0px;
           border: none;
           border-radius: 5px;
@@ -96,6 +78,7 @@ export default function Training() {
           font-size: 15px;
           font-weight: 500;
           text-align: center;
+          text-decoration: none;
           -webkit-appearance: none;
           appearance: none;
           cursor: pointer;
@@ -106,11 +89,9 @@ export default function Training() {
           background-color: #2e4c9f !important;
           text-decoration: none;
         }
-
-
-
       `}</style>
     </div>
+
 
 
 
