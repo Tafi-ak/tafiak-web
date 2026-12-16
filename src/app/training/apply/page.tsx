@@ -124,8 +124,6 @@ export default function ApplyPage() {
           name="graduationYear"
           aria-label="High school graduation year"
           placeholder="Graduation year (e.g., 2028)"
-          min={2020}
-          max={2040}
           required
           className="form-input"
         />
