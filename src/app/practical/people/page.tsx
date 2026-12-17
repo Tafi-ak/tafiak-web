@@ -1,6 +1,6 @@
 
 
-export default function Practical(){
+export default function PeoplePage(){
     return(
 
 
