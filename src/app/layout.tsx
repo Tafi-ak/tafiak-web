@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Header from "../components/Header";
-import Footer from "../components/Footer";
 import "./globals.css";
+import LayoutShell from "../components/LayoutShell";
+
 
 
 const geistSans = Geist({
@@ -112,15 +112,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
 
-        <div className="page-container">
-          <Header />
+        <LayoutShell>{children}</LayoutShell>
 
-          <main className="content">
-            <div className="each-page-box">{children}</div>
-          </main>
-
-          <Footer />
-        </div>
       </body>
     </html>
   );

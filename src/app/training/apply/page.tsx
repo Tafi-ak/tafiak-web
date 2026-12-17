@@ -81,6 +81,8 @@ export default function ApplyPage() {
 
   return (
     <>
+      <title>{"Apply \u2022 Abdullahil Kafi (tafiak)"}</title>
+
       <h1>Application Form</h1>
 
       <p>
