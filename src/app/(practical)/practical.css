@@ -1,0 +1,87 @@
+body:has(.practical-container) {
+  margin: 0;
+  padding: 0;
+}
+
+
+@scope (.practical-container) {
+  *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+
+
+
+  /* Practical Container itself (use :scope to style .practical-container) */
+  :scope {
+    background-color: #658268;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: clip;
+  }
+
+  .practical-content {
+    flex: 1;
+  }
+
+
+
+
+
+
+  /* Practical Header */
+  .practical-header {
+    background-color: #e0a4a4;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+  /* Practical Footer */
+  .practical-footer {
+    background-color: #273829;
+    margin-top: auto;
+    color: #b8c7bc;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: .8rem;
+    padding-left: 1rem;
+  }
+
+
+
+
+
+
+
+  /* Any new styles you write here (like h1, p, .card, a:hover) will ONLY affect /practical */
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+
+
+
+
+
+
+
+
+  
+
+
+
+  
+}

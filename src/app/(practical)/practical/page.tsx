@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function PracticalPage() {
-  redirect("/practical/people");
+  redirect("/practical/writers");
 }

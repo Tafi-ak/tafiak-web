@@ -14,7 +14,7 @@ export default function Contact() {
       <h1>Contact me</h1>
 
       <p>
-        Have questions about Math Olympiads, <Link href="/program">programs</Link>, or anything else - or just want to say hello? The best way to reach out to me is via email:{" "}
+        Have questions about Math Olympiads, <Link href="/training">training</Link>, or anything else - or just want to say hello? The best way to reach out to me is via email:{" "}
         <b style={{ display: "block", textAlign: "center", margin: ".5rem 0" }}>
           <a href="mailto:kafi@tafiak.com">kafi@tafiak.com</a>
         </b>{" "}

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import mePhoto from "../../public/images/me.jpg";
+import mePhoto from "../../../public/images/me.jpg";
 
 export const metadata: Metadata = {
   alternates: {

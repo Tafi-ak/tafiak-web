@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import PracticalHeader from "./_components/PracticalHeader";
-import PracticalFooter from "./_components/PracticalFooter";
+import PracticalHeader from "../../components/PracticalHeader";
+import PracticalFooter from "../../components/PracticalFooter";
 import "./practical.css";
 
 
@@ -19,14 +19,10 @@ export default function PracticalLayout({
   return (
 
     <div className="practical-container">
-
       <PracticalHeader />
-
       <main className="practical-content">{children}</main>
-
       <PracticalFooter />
-      
     </div>
-
+    
   );
 }
