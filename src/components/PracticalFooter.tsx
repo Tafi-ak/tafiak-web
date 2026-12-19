@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 
 export default function PracticalFooter() {
 
@@ -14,7 +13,7 @@ export default function PracticalFooter() {
   return (
     <footer className="practical-footer">
 
-      <p className="copy-right-text">&copy; {year} <Link href="/">Abdullahil Kafi</Link> &bull;{" "} <a href="https://github.com/Tafi-ak/tafiak-web/blob/main/LICENSE">MIT License</a></p>
+      <p className="copy-right-text">&copy; {year} <a href="/">Abdullahil Kafi</a> &bull;{" "} <a href="https://github.com/Tafi-ak/tafiak-web/blob/main/LICENSE">MIT License</a></p>
 
     </footer>
   );

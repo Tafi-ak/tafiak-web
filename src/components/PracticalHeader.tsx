@@ -5,9 +5,9 @@ export default function PracticalHeader() {
 
     <header className="practical-header">
       <nav>
-        <Link href="/practical">Practical</Link>
-        <Link href="/practical/people">People</Link>
-        <Link href="/">Main Site</Link>
+        <a href="/practical">Practical</a>
+        <a href="/practical/people">People</a>
+        <a href="/">Main Site</a>
       </nav>
     </header>
     
