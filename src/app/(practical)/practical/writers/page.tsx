@@ -1,100 +1,227 @@
 import Link from "next/link";
 
+const writers = [
+  {
+    slug: "amir-hamza",
+    name: "Amir Hamza",
+    subjects: "Physics, Chemistry",
+    note: "HSC Science • Clean diagrams & graphs",
+  },
+  {
+    slug: "practical-hub-bd",
+    name: "Practical Hub BD",
+    subjects: "Biology, Higher Math",
+    note: "HSC Science • Detailed labeling",
+  },
+  {
+    slug: "xyz",
+    name: "XYZ",
+    subjects: "ICT, Physics",
+    note: "HSC Science • Fast delivery",
+  },
+];
+
 export default function WritersPage() {
   return (
-
     <>
 
+      <section>
 
-    <section>
-      <h1>Writers</h1>
-      <p>প্রোফাইল দেখতে বা অর্ডার করতে নিচের যেকোনো বক্সে ক্লিক করুন।</p>
+        
+        <h1 style={{fontSize: "20px"}}>Writers</h1>
+        <p className="writers-intro">
+          প্রোফাইল দেখতে বা অর্ডার করতে নিচের যেকোনো বক্সে ক্লিক করুন, প্রোফাইল ইংরেজি নামের আদ্যক্ষর অনুযায়ী সাজানো।
+        </p>
 
-      <div className="writers-grid">
-        <Link href="/practical/writers/writer-1" className="writer-card">
+        <div className="writers-grid">
+          {writers.map((writer) => (
+            <Link
+              key={writer.slug}
+              href={`/practical/writers/${writer.slug}`}
+              className="writer-card"
+            >
+              <h2 className="writer-name">{writer.name}</h2>
+              <p className="writer-subjects">{writer.subjects}</p>
+              <p className="writer-note">{writer.note}</p>
+            </Link>
+          ))}
+        </div>
+
+
+
+
+
+        <div className="join-writer-box">
           <div>
-            <h2>আব্দুল্লাহিল কাফি • Abdullahil Kafi</h2>
-            <p>পদার্থবিজ্ঞান ও রসায়ন • Physics & Chemistry</p>
+            <h2 className="join-writer-title">আপনিও কি প্র্যাকটিক্যাল খাতা লেখেন?</h2>
+            <p className="join-writer-text">
+              আপনার হাতের লেখা ও চিত্র সুন্দর, অথবা হাতে প্রচুর সময় আছে? তাহলে ছাত্রছাত্রীদের থেকে অর্ডার নিতে আগ্রহী হলে আমাদের এই তালিকায় যুক্ত হতে হোয়াটসঅ্যাপে বা ইমেইলে যোগাযোগ করুন।
+            </p>
           </div>
-          <span>প্রোফাইল দেখুন →</span>
-        </Link>
 
-        <Link href="/practical/writers/writer-2" className="writer-card">
-          <div>
-            <h2>তাসনিম রহমান • Tasnim Rahman</h2>
-            <p>জীববিজ্ঞান ও উচ্চতর গণিত • Biology & Higher Math</p>
+          <div className="join-writer-actions">
+            <a
+              href="https://wa.me/8801735198945"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="join-writer-btn primary"
+            >
+              WhatsApp
+            </a>
+
+            <a
+              href="mailto:kafi@tafiak.com"
+              className="join-writer-btn secondary"
+            >
+              Email
+            </a>
           </div>
-          <span>প্রোফাইল দেখুন →</span>
-        </Link>
+        </div>
 
 
-
-        <Link href="/practical/writers/writer-2" className="writer-card">
-          <div>
-            <h2>তাসনিম রহমান • Tasnim Rahman</h2>
-            <p>জীববিজ্ঞান ও উচ্চতর গণিত • Biology & Higher Math</p>
-          </div>
-          <span>প্রোফাইল দেখুন →</span>
-        </Link>
-
-        {/* Add as many <Link className="writer-card"> boxes as you want — they will automatically wrap 2 per row */}
-      </div>
-    </section>
+      </section>
 
 
 
 
-    <style>{/* css */`
 
-          /* 2-Column Grid for Writer Boxes */
-        .writers-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr); /* 2 equal boxes in a row */
-            gap: 1.25rem; /* space between boxes */
-            margin-top: 1.5rem;
+
+      <style>{/* css */`
+        .writers-intro {
+          color: #000000;
+          font-size: 0.95rem;
+          margin-bottom: 1.5rem;
         }
 
-        /* Individual Clickable Box */
+        .writers-grid {
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1rem;
+        }
+
         .writer-card {
-            background-color: #f4f1e9; /* warm off-white/cream to match your sage & brown theme */
-            color: #1f2922;
-            border: 1.5px solid rgba(0, 0, 0, 0.15);
-            border-radius: 5px;
-            padding: 1.25rem;
-            text-decoration: none;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 0.75rem;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+          background-color: #f4f1e9;
+          color: #181a18;
+          border: .5px solid #181a18;
+          border-radius: 4px;
+          padding: 1rem 1.15rem;
+          text-decoration: none;
+          display: flex;
+          flex-direction: column;
+          gap: 0.35rem;
+          transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
         }
 
         .writer-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+          background-color: #faf8f2;
+          transform: translate(-2px, -2px);
+          box-shadow: 1px 1px 0 #181a18;
         }
 
-        /* Stack 1 box per row on small phone screens */
-        @media (max-width: 40rem) {
-            .writers-grid {
+        .writer-card:active {
+          transform: translate(0, 0);
+          box-shadow: none;
+        }
+
+        .writer-name {
+          font-size: 1.3rem;
+          font-weight: 700;
+          letter-spacing: -0.01em;
+          margin: 0;
+        }
+
+        .writer-subjects {
+          font-size: 0.9rem;
+          font-weight: 600;
+          color: #3d5240;
+          margin: 0;
+        }
+
+        .writer-note {
+          font-size: 0.82rem;
+          color: #55524a;
+          margin: 0.25rem 0 0;
+          padding-top: 0.45rem;
+          border-top: 1px dashed #c7c1b3;
+        }
+
+        @media (max-width: 48rem) {
+          .writers-grid {
             grid-template-columns: 1fr;
-            }
+          }
         }
 
-    
-    
-    `}</style>
 
 
+        .join-writer-box {
+          margin-top: 2rem;
+          background-color: #f4f1e9;
+          color: #181a18;
+          border: 1.5px dashed #181a18;
+          border-radius: 4px;
+          padding: 1.15rem 1.25rem;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 1rem;
+        }
+
+        .join-writer-title {
+          font-size: 1.05rem;
+          font-weight: 700;
+          margin: 0 0 0.25rem;
+        }
+
+        .join-writer-text {
+          font-size: 0.88rem;
+          color: #4a4842;
+          margin: 0;
+          max-width: 32rem;
+        }
+
+        .join-writer-actions {
+          display: flex;
+          align-items: center;
+          gap: 0.65rem;
+          flex-wrap: wrap;
+        }
+
+        .join-writer-btn {
+          display: inline-block;
+          font-size: 0.88rem;
+          font-weight: 600;
+          padding: 0.5rem 0.95rem;
+          border: 1.5px solid #181a18;
+          border-radius: 4px;
+          text-decoration: none;
+          white-space: nowrap;
+          transition: transform 0.12s ease, box-shadow 0.12s ease;
+        }
+
+        .join-writer-btn.primary {
+          background-color: #273829;
+          color: #ffffff;
+        }
+
+        .join-writer-btn.secondary {
+          background-color: #faf8f2;
+          color: #181a18;
+        }
+
+        .join-writer-btn:hover {
+          transform: translate(-2px, -2px);
+          box-shadow: 3px 3px 0 #181a18;
+        }
+
+        .join-writer-btn:active {
+          transform: translate(0, 0);
+          box-shadow: none;
+        }
 
 
+      `}</style>
 
-    
     </>
-
-
-
-
-
   );
 }
