@@ -18,7 +18,7 @@ export default function PracticalLayout({
 }) {
   return (
 
-    <div className="practical-container">
+    <div id="practical-container" className="practical-container">
       <PracticalHeader />
       <main className="practical-content">{children}</main>
       <PracticalFooter />
