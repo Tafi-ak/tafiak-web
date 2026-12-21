@@ -1,52 +1,100 @@
+import Link from "next/link";
+
+export default function WritersPage() {
+  return (
+
+    <>
 
 
-export default function WritersPage(){
-    return(
+    <section>
+      <h1>Writers</h1>
+      <p>প্রোফাইল দেখতে বা অর্ডার করতে নিচের যেকোনো বক্সে ক্লিক করুন।</p>
+
+      <div className="writers-grid">
+        <Link href="/practical/writers/writer-1" className="writer-card">
+          <div>
+            <h2>আব্দুল্লাহিল কাফি • Abdullahil Kafi</h2>
+            <p>পদার্থবিজ্ঞান ও রসায়ন • Physics & Chemistry</p>
+          </div>
+          <span>প্রোফাইল দেখুন →</span>
+        </Link>
+
+        <Link href="/practical/writers/writer-2" className="writer-card">
+          <div>
+            <h2>তাসনিম রহমান • Tasnim Rahman</h2>
+            <p>জীববিজ্ঞান ও উচ্চতর গণিত • Biology & Higher Math</p>
+          </div>
+          <span>প্রোফাইল দেখুন →</span>
+        </Link>
 
 
-        <>
+
+        <Link href="/practical/writers/writer-2" className="writer-card">
+          <div>
+            <h2>তাসনিম রহমান • Tasnim Rahman</h2>
+            <p>জীববিজ্ঞান ও উচ্চতর গণিত • Biology & Higher Math</p>
+          </div>
+          <span>প্রোফাইল দেখুন →</span>
+        </Link>
+
+        {/* Add as many <Link className="writer-card"> boxes as you want — they will automatically wrap 2 per row */}
+      </div>
+    </section>
 
 
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam facilis omnis necessitatibus repudiandae dolores dolorem doloremque! Illum molestias porro dolorem aspernatur voluptate inventore reiciendis dolorum, eveniet expedita eaque officia iusto!
-        </p>
+
+
+    <style>{/* css */`
+
+          /* 2-Column Grid for Writer Boxes */
+        .writers-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 equal boxes in a row */
+            gap: 1.25rem; /* space between boxes */
+            margin-top: 1.5rem;
+        }
+
+        /* Individual Clickable Box */
+        .writer-card {
+            background-color: #f4f1e9; /* warm off-white/cream to match your sage & brown theme */
+            color: #1f2922;
+            border: 1.5px solid rgba(0, 0, 0, 0.15);
+            border-radius: 5px;
+            padding: 1.25rem;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.75rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .writer-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Stack 1 box per row on small phone screens */
+        @media (max-width: 40rem) {
+            .writers-grid {
+            grid-template-columns: 1fr;
+            }
+        }
+
+    
+    
+    `}</style>
 
 
 
 
-        <p>
-            lorem ipsum dolor sit amet consectetur adipisicing elit. Totam facilis omnis necessitatibus repudiandae dolores dolorem doloremque! Illum molestias porro dolorem aspernatur voluptate inventore reiciendis dolorum, eveniet expedita eaque officia iusto!
-        </p>
 
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore officia voluptates quo excepturi impedit sed eligendi est, culpa ad aliquid enim aliquam quaerat magnam dignissimos. Laboriosam dignissimos ipsam voluptatibus odio!
-
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt dolores eum placeat fugiat ipsum, ea veniam? Soluta aliquam tempore illo, ut placeat incidunt dignissimos iste cum corrupti, nostrum sapiente perferendis?
-
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem, harum voluptatum molestiae placeat, similique deserunt vero corporis quae delectus repellendus eius maiores dicta, inventore odit aperiam vitae totam. Voluptas, atque!
-
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veniam beatae vero magni voluptatum, dolores nesciunt aperiam debitis dolore molestiae et dolorum odio explicabo necessitatibus. Itaque earum laudantium dignissimos molestiae necessitatibus?
-
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. A dolorum quibusdam, vel iste quod magni non molestias itaque earum officiis placeat suscipit nobis, corrupti odit laborum reprehenderit, nulla temporibus. Impedit.
-
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum, libero, placeat optio dolorum maxime dicta laboriosam quisquam aperiam, eos ad quis natus similique? Modi incidunt dicta natus adipisci quos non.
-
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorem nesciunt facilis nam assumenda alias dignissimos temporibus provident vero numquam? Fuga animi eos commodi debitis laborum voluptates dolore neque, autem sit!
+    
+    </>
 
 
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque dicta sunt dignissimos, corporis nam nostrum officiis asperiores eligendi amet facilis veritatis provident eius quaerat. Soluta facere nostrum iste minus culpa!
 
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus odio quia dignissimos asperiores vero similique earum iusto totam suscipit amet, ducimus dolorum provident odit excepturi expedita ut repellat! Ratione, sequi!
 
-        বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন বাংলাটেক্সট দিয়ে বিনামূল্যে অনলাইনে ফোনেটিক পদ্ধতিতে বাংলা লিখুন 
-        
-        
-        </>
 
-        
-            
-        
-        
-        
-
-    )
+  );
 }
