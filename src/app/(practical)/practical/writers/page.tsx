@@ -35,7 +35,7 @@ export default function WritersPage() {
 
         <div className="writers-grid">
           {writers.map((writer) => (
-            <Link
+            <a
               key={writer.slug}
               href={`/practical/writers/${writer.slug}`}
               className="writer-card"
@@ -43,7 +43,7 @@ export default function WritersPage() {
               <h2 className="writer-name">{writer.name}</h2>
               <p className="writer-subjects">{writer.subjects}</p>
               <p className="writer-note">{writer.note}</p>
-            </Link>
+            </a>
           ))}
         </div>
 

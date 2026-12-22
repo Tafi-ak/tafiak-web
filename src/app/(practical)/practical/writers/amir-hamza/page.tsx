@@ -206,30 +206,20 @@ export default function AmirHamza() {
       }
 
       @media (max-width: 768px) {
-  .writer-page-container {
-    padding: 0 16px; /* Prevents text from touching phone screen edges */
-  }
+        .writer-page-things {
+          grid-template-columns: 1fr;
+          grid-template-rows: auto;
+          grid-template-areas:
+          "image"
+          "contents"
+          "contacts";
+      }
 
-  .writer-page-things {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .writer-image,
-  .writer-contents,
-  .writer-contacts {
-    width: 100%;
-    height: auto;
-    min-height: 0;
-  }
-
-  .writer-contacts {
-    align-items: flex-start; /* Aligns contact text & WhatsApp button to the left on mobile */
-    text-align: left;
-  }
-}
-
+        .writer-image,
+        .writer-contacts {
+          width: 100%;
+        }
+      }
     `}</style>
 
 
