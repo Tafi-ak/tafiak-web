@@ -19,21 +19,21 @@ export default function PracticalFooter() {
 
         <div className="practical-footer-social-links">
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/abdullahilkafi"
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaLinkedin size={20} />
           </a>
           <a
-            href="https://discord.com"
+            href="https://discord.com/users/819907792935976992"
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaDiscord size={20} />
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/Tafi-ak"
             target="_blank"
             rel="noopener noreferrer"
           >

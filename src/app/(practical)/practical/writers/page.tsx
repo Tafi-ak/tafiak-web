@@ -155,9 +155,8 @@ export default function WritersPage() {
 
         .join-writer-box {
           margin-top: 2rem;
-          background-color: #f4f1e9;
+          background-color: #f1e7ca;
           color: #181a18;
-          border: 1.5px dashed #181a18;
           border-radius: 4px;
           padding: 1.15rem 1.25rem;
           display: flex;

@@ -88,7 +88,7 @@ export default function About() {
         }
         @media (max-width: 48rem) {
           .about-photo{
-            width: 135px;
+            width: 150px;
             height: auto;
           }
         }
