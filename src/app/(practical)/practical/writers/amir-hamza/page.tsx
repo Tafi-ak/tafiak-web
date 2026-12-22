@@ -63,7 +63,7 @@ export default function AmirHamza() {
                 rel="noopener noreferrer"
                 className="sample-link"
               >
-                📄 হাতের লেখা দেখুন
+                হাতের লেখা দেখুন
               </a>
               <a
                 href="https://kommodo.ai"
@@ -71,7 +71,7 @@ export default function AmirHamza() {
                 rel="noopener noreferrer"
                 className="sample-link"
               >
-                🖼️ চিত্র দেখুন
+                চিত্র দেখুন
               </a>
             </div>
           </div>

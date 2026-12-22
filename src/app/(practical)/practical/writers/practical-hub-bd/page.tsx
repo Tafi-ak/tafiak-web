@@ -1,12 +1,12 @@
 "use client";
 
 import Image from "next/image";
-// import practicalHubBD from "../../../../../../public/images/me.jpg";
+import practicalHubBD from "../../../../../../public/images/practical-hub-bd.jpg";
 
 
 
 
-export default function AmirHamza() {
+export default function PracticalHubBD() {
   return (
 
     <>
@@ -18,12 +18,12 @@ export default function AmirHamza() {
       <div className="writer-page-things">
           
         <div className="writer-image">
-          {/* <Image
+          <Image
             src={practicalHubBD}
-            alt="Amir Hamza"
-            className="hamza-photo"
-          /> */}
-          IMAGE
+            alt="Practical Hub BD"
+            className="practical-hub-bd-photo"
+          />
+          
         </div>
 
           <div className="writer-contents">
@@ -83,20 +83,12 @@ export default function AmirHamza() {
 
             <div className="sample-links">
               <a
-                href="https://kommodo.ai"
+                href="https://www.facebook.com/share/1AAZs2k92Z/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sample-link"
               >
-                📄 হাতের লেখা দেখুন
-              </a>
-              <a
-                href="https://kommodo.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="sample-link"
-              >
-                🖼️ চিত্র দেখুন
+                ফেসবুক পেজ
               </a>
             </div>
           </div>
@@ -104,7 +96,7 @@ export default function AmirHamza() {
           {/* 3. Contacts Box */}
           <div className="writer-contacts">
             <span className="contact-span">অর্ডার করতে যোগাযোগঃ</span>
-            <span>📞01319-207881</span>
+            <span>📞 01319-207881</span>
               <a
               href="https://wa.me/8801319207881"
               target="_blank"
@@ -183,7 +175,7 @@ export default function AmirHamza() {
       .sample-link {
         background-color: #6a6ab9;
         color: #ffffff;
-        padding: 6px 12px;
+        padding: 8px 30px;
         border-radius: 8px;
         text-decoration: none;
         font-weight: 500;
@@ -220,8 +212,8 @@ export default function AmirHamza() {
         background-color: #1ebe5d;
       }
 
-      .hamza-photo{
-        width: 150px;
+      .practical-hub-bd-photo{
+        width: 170px;
         height: auto;
       }
 
