@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+// import practicalHubBD from "../../../../../../public/images/me.jpg";
+
 
 
 
@@ -16,7 +18,12 @@ export default function AmirHamza() {
       <div className="writer-page-things">
           
         <div className="writer-image">
-          
+          {/* <Image
+            src={practicalHubBD}
+            alt="Amir Hamza"
+            className="hamza-photo"
+          /> */}
+          IMAGE
         </div>
 
           <div className="writer-contents">
@@ -96,7 +103,7 @@ export default function AmirHamza() {
 
           {/* 3. Contacts Box */}
           <div className="writer-contacts">
-            <span className="contact-span">যোগাযোগ:</span>
+            <span className="contact-span">অর্ডার করতে যোগাযোগঃ</span>
             <span>📞01319-207881</span>
               <a
               href="https://wa.me/8801319207881"
@@ -219,7 +226,7 @@ export default function AmirHamza() {
       }
 
       .contact-span{
-        font-size: 20px;
+        font-size: 17px;
         font-weight: 600;
       }
 

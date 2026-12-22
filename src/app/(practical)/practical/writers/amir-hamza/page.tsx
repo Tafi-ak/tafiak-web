@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import amirHamza from "../../../../../../public/images/me.jpg";
+// import amirHamza from "../../../../../../public/images/me.jpg";
 
 
 
@@ -17,11 +17,12 @@ export default function AmirHamza() {
       <div className="writer-page-things">
           
         <div className="writer-image">
-          <Image
+          {/* <Image
             src={amirHamza}
             alt="Amir Hamza"
             className="hamza-photo"
-          />
+          /> */}
+          IMAGE
         </div>
 
           <div className="writer-contents">
@@ -77,7 +78,7 @@ export default function AmirHamza() {
 
           {/* 3. Contacts Box */}
           <div className="writer-contacts">
-            <span className="contact-span">যোগাযোগ:</span>
+            <span className="contact-span">অর্ডার করতে যোগাযোগঃ</span>
             <span>📞01886-916174</span>
               <a
               href="https://wa.me/8801886916174"
@@ -135,6 +136,7 @@ export default function AmirHamza() {
         grid-area: contents;
         min-height: 500px;
         width: 100%;
+        line-height: 1.7;
       }
 
       .writer-contents ul {
@@ -199,25 +201,24 @@ export default function AmirHamza() {
       }
 
       .contact-span{
-        font-size: 20px;
+        font-size: 17px;
         font-weight: 600;
       }
 
       @media (max-width: 768px) {
         .writer-page-things {
-          display: flex;          /* Switches cleanly to a vertical stack on mobile */
-          flex-direction: column;
-          gap: 16px;
-        }
+          grid-template-columns: 1fr;
+          grid-template-rows: auto;
+          grid-template-areas:
+          "image"
+          "contents"
+          "contacts";
+      }
 
         .writer-image,
-        .writer-contents,
         .writer-contacts {
           width: 100%;
-          height: auto;
-          min-height: 0;
         }
-
       }
     `}</style>
 
