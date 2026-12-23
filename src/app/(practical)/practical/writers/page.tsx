@@ -1,17 +1,23 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Writers",
+  description: "List of practical writers",
+}
 
 const writers = [
   {
-    slug: "amir-hamza",
-    name: "Amir Hamza",
+    slug: "a-n-science-lab",
+    name: "A & N Science Lab",
     subjects: "Physics, Chemistry",
-    note: "HSC Science • Clean diagrams & graphs",
+    note: "HSC Science • Physics • Chemistry • Math • Biology • ICT",
   },
   {
     slug: "practical-hub-bd",
     name: "Practical Hub BD",
     subjects: "Biology, Higher Math",
-    note: "HSC Science • Detailed labeling",
+    note: "HSC Science • Physics • Chemistry • Math • Biology • ICT",
   },
   {
     slug: "xyz",

@@ -11,6 +11,8 @@ export default function PracticalHubBD() {
 
     <>
 
+    <title>Practical Hub BD &bull; Practical</title>
+
     <div className="writer-page-container">
       <h1>Practical Hub BD</h1>
 
@@ -21,7 +23,12 @@ export default function PracticalHubBD() {
           <Image
             src={practicalHubBD}
             alt="Practical Hub BD"
-            className="practical-hub-bd-photo"
+            style={{
+              width: '180px',
+              height: 'auto',
+              border: '3px solid #7f5947',
+              objectFit: 'cover',
+            }}
           />
           
         </div>
@@ -210,11 +217,6 @@ export default function PracticalHubBD() {
 
       .whatsapp-btn:hover {
         background-color: #1ebe5d;
-      }
-
-      .practical-hub-bd-photo{
-        width: 170px;
-        height: auto;
       }
 
       .contact-span{

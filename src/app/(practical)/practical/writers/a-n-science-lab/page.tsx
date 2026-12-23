@@ -1,28 +1,34 @@
 "use client";
 
 import Image from "next/image";
-// import amirHamza from "../../../../../../public/images/me.jpg";
+import anScienceLab from "../../../../../../public/images/a-n-science-lab.jpg";
 
 
 
-export default function AmirHamza() {
+export default function ANScienceLab() {
   return (
 
     <>
 
+    <title>A &amp; N Science Lab &bull; Practical</title>
+
     <div className="writer-page-container">
-      <h1>Amir Hamza</h1>
+      <h1>A &amp; N Science Lab</h1>
 
 
       <div className="writer-page-things">
           
         <div className="writer-image">
-          {/* <Image
-            src={amirHamza}
-            alt="Amir Hamza"
-            className="hamza-photo"
-          /> */}
-          IMAGE
+          <Image
+            src={anScienceLab}
+            alt="A and N Science Lab"
+            style={{
+              width: '190px',
+              height: 'auto',
+              border: '3px solid #7f5947',
+              objectFit: 'cover',
+            }}
+          />
         </div>
 
           <div className="writer-contents">
@@ -54,11 +60,19 @@ export default function AmirHamza() {
               </li>
             </ul>
 
+            <h3>নির্ধারিত রেটঃ</h3>
+
+            <ul>
+              <li>যেকোনো বিষয়েরই প্রাকটিক্যাল খাতা লিখানোর মূল্য ৪৫০ টাকা।</li>
+            </ul>
+
+            <br/>
+
             <h3>আমাদের কাজের নমুনাঃ</h3>
 
             <div className="sample-links">
               <a
-                href="https://kommodo.ai"
+                href="https://kommodo.ai/i/pIjmJZJmHDueqLI1jq8b"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sample-link"
@@ -66,7 +80,7 @@ export default function AmirHamza() {
                 হাতের লেখা দেখুন
               </a>
               <a
-                href="https://kommodo.ai"
+                href="https://kommodo.ai/i/00PKC407MXot2lcZ0AIr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sample-link"
@@ -193,11 +207,6 @@ export default function AmirHamza() {
 
       .whatsapp-btn:hover {
         background-color: #1ebe5d;
-      }
-
-      .hamza-photo{
-        width: 150px;
-        height: auto;
       }
 
       .contact-span{
