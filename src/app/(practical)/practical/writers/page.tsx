@@ -10,19 +10,19 @@ const writers = [
   {
     slug: "a-n-science-lab",
     name: "A & N Science Lab",
-    subjects: "Physics, Chemistry",
+    subjects: "স্বল্প মূল্যে নিখুঁত ও সুন্দর হাতের লেখায় প্রাকটিক্যাল খাতা লিখে দেওয়া হয়!",
     note: "HSC Science • Physics • Chemistry • Math • Biology • ICT",
   },
   {
     slug: "practical-hub-bd",
     name: "Practical Hub BD",
-    subjects: "Biology, Higher Math",
+    subjects: "তত্ত্ব থেকে প্রয়োগে, নির্ভুল প্র্যাকটিক্যাল খাতা তৈরিতে আমরা আপনার নির্ভরযোগ্য সহযোগী।",
     note: "HSC Science • Physics • Chemistry • Math • Biology • ICT",
   },
   {
     slug: "xyz",
     name: "XYZ",
-    subjects: "ICT, Physics",
+    subjects: "প্র্যাকটিক্যাল ঘর",
     note: "HSC Science • Fast delivery",
   },
 ];
@@ -138,8 +138,7 @@ export default function WritersPage() {
 
         .writer-subjects {
           font-size: 0.9rem;
-          font-weight: 600;
-          color: #3d5240;
+          color: #36651c;
           margin: 0;
         }
 
