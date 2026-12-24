@@ -138,7 +138,7 @@ export default function WritersPage() {
 
         .writer-subjects {
           font-size: 0.9rem;
-          color: #36651c;
+          color: #264615;
           margin: 0;
         }
 
