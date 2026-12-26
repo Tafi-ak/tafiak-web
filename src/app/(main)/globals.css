@@ -381,7 +381,7 @@ footer a:hover {
   }
 
   .footer-license-div {
-    flex-direction: column-reverse;
+    flex-direction: column;
     text-align: center;
     gap: 0.625rem;
   }
