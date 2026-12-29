@@ -32,7 +32,7 @@ export default function Training() {
         <li>
           Weekly problem sets (psets) and handouts&mdash;see a sample handout on{" "}
           <a href="/pdf/pop.pdf" rel="noopener noreferrer">
-            Power of a Point and its Linearity
+            Power of a Point and its Linearity (PDF)
           </a>
           .
         </li>
