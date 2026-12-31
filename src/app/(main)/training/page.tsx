@@ -30,11 +30,24 @@ export default function Training() {
       <ul className="program-structure-ul">
         <li>Weekly 2-hour 1-on-1 sessions.</li>
         <li>
-          Weekly problem sets (psets) and handouts&mdash;see a sample handout on{" "}
-          <a href="/pdf/pop.pdf" rel="noopener noreferrer">
-            Power of a Point and its Linearity (PDF)
-          </a>
-          .
+          Weekly problem sets (psets) and handouts. See sample handouts:{" "}
+          <ul className="sample-handouts-list">
+
+            <li>
+              <a href="/pdf/pop.pdf" rel="noopener noreferrer">
+                Power of a Point and its Linearity (PDF)
+              </a>
+              .
+            </li>
+            <li>
+              <a href="/pdf/inv-monov.pdf" rel="noopener noreferrer">
+                Invariants and Monovariants (PDF)
+              </a>
+              .
+            </li>
+              
+          </ul>
+          
         </li>
         <li>Feedback on submitted pset solutions.</li>
       </ul>
@@ -89,6 +102,12 @@ export default function Training() {
           background-color: #2e4c9f !important;
           text-decoration: none;
         }
+
+        ul.sample-handouts-list{
+          gap: 3px;
+          margin-top: 8px;
+        }
+
       `}</style>
     </div>
 
